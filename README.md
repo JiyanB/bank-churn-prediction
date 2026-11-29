@@ -1,6 +1,7 @@
 # Förutsägelse av kundbortfall (churn) i en bank
 
 Individuell inlämning i kursen *Statistisk programmering och maskininlärning* (Supervised Learning, klassificering).
+Författare: Jiyan Berg
 
 **Syfte:** Undersöka vilka kundegenskaper som hänger ihop med att en bankkund lämnar banken, och bygga modeller som uppskattar risken för enskilda kunder.
 
@@ -17,8 +18,8 @@ Individuell inlämning i kursen *Statistisk programmering och maskininlärning* 
 
 ## Så kör du notebooken
 ```bash
-git clone <URL-till-ditt-repo>
-cd <repo-mappen>
+git clone https://github.com/JiyanB/bank-churn-prediction.git
+cd bank-churn-prediction
 
 python -m venv .venv
 # Windows:  .venv\Scripts\activate
