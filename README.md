@@ -11,7 +11,7 @@ Individuell inlämning i kursen *Statistisk programmering och maskininlärning* 
 ## Innehåll
 | Fil | Beskrivning |
 |---|---|
-| `churn_analysis_Jiyan_Berg_enkel.ipynb` | Notebooken med hela analysen (börja här) |
+| `churn_analysis_Jiyan_Berg.ipynb` | Notebooken med hela analysen (börja här) |
 | `Bank_Customer_Churn_Prediction.csv` | Datasetet |
 | `requirements.txt` | Python-paket som behövs |
 
