@@ -1,6 +1,6 @@
 # Förutsägelse av kundbortfall (churn) i en bank
 
-Individuell inlämning i kursen *Statistisk programmering och maskininlärning* (Supervised Learning, klassificering).
+Individuell inlämning i kursen *Statistisk programmering och maskininlärning* (Supervised Learning, klassificering).  
 Författare: Jiyan Berg
 
 **Syfte:** Undersöka vilka kundegenskaper som hänger ihop med att en bankkund lämnar banken, och bygga modeller som uppskattar risken för enskilda kunder.
