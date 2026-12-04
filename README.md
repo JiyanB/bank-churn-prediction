@@ -23,15 +23,52 @@ Alla utskrifter och diagram är sparade i notebooken, så du kan läsa den direk
 ## Så kör du notebooken
 Kräver Python 3.11 eller senare (testad med Python 3.12).
 
+### 1. Klona repositoryt
 ```bash
 git clone https://github.com/JiyanB/bank-churn-prediction.git
 cd bank-churn-prediction
-
-python -m venv .venv
-# Windows:  .venv\Scripts\activate
-# Mac/Linux: source .venv/bin/activate
-
-pip install -r requirements.txt
-jupyter notebook churn_analysis_Jiyan_Berg.ipynb
 ```
-Välj **Run → Run All Cells**. Kör cellerna uppifrån och ned (senare kapitel använder modeller som tränas i tidigare kapitel). CSV-filen måste ligga i samma mapp som notebooken. Slumpfrö (`SEED = 42`) är satt, så resultaten blir desamma vid varje körning.
+
+### 2. Skapa en virtuell miljö
+
+``` bash
+python -m venv .venv
+```
+### 3. Aktivera miljön
+
+**Windows:**
+
+```
+.venv\Scripts\activate
+```
+
+**Mac/Linux:**
+
+``` bash
+source .venv/bin/activate
+```
+
+### 4. Installera nödvändiga paket
+
+``` bash
+python -m pip install -r requirements.txt
+python -m pip install ipykernel
+```
+
+### 5. Öppna notebooken i VS Code
+
+Öppna filen `churn_analysis_Jiyan_Berg.ipynb` i VS Code.
+
+Kontrollera att notebooken använder projektets virtuella miljö (`.venv`)
+som Python-kernel:
+
+1.  Klicka på kernel-namnet uppe till höger i notebooken.
+2.  Välj **Select Another Kernel**.
+3.  Välj **Python Environments**.
+4.  Välj projektets `.venv`.
+
+**Viktigt:** Notebooken måste använda samma Python-miljö som där paketen installerades. Annars kan importfel uppstå även om paketen är korrekt installerade.
+
+### 6. Kör analysen
+
+Välj **Run → Run All Cells**. Kör cellerna uppifrån och ned eftersom senare kapitel använder modeller som tränas i tidigare kapitel. CSV-filen måste ligga i samma mapp som notebooken. Slumpfrö (`SEED = 42`) är satt, så resultaten blir desamma vid varje körning.
