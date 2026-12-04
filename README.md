@@ -72,3 +72,9 @@ som Python-kernel:
 ### 6. Kör analysen
 
 Välj **Run → Run All Cells**. Kör cellerna uppifrån och ned eftersom senare kapitel använder modeller som tränas i tidigare kapitel. CSV-filen måste ligga i samma mapp som notebooken. Slumpfrö (`SEED = 42`) är satt, så resultaten blir desamma vid varje körning.
+
+Alternativt i webbläsaren:
+
+``` bash
+jupyter notebook churn_analysis_Jiyan_Berg.ipynb
+```
